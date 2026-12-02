@@ -1,0 +1,12 @@
+{
+  "name": "07-modules",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "esm": "node esm/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
